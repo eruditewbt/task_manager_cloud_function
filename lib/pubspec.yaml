@@ -1,0 +1,33 @@
+name: task_manager_cloud_function
+description: Server-side functions for Task Manager
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  firebase_storage: ^13.0.3
+  cloud_firestore: ^6.0.3
+  shelf_router: ^1.1.4
+  shelf: ^1.4.2
+  functions_framework: ^0.4.3+1
+  firebase_admin: ^0.3.1
+  # firebase_admin: ^4.1.1
+  # functions_framework: 0.4.3+1
+  # shelf: ^1.4.0
+  # shelf_router: ^1.0.0
+  # cloud_firestore: ^4.3.3
+  # # dotenv: ^4.1.0
+  # firebase_storage: ^11.6.0 # optional if you need storage
+dev_dependencies:
+  lints: ^6.0.0
+
+
+
+  # firebase_admin: ^4.1.1
+  # functions_framework: 0.4.3+1
+  # shelf: ^1.4.0
+  # shelf_router: ^1.0.0
+  # cloud_firestore: ^4.3.3
+  # dotenv: ^4.1.0
+  # firebase_storage: ^11.6.0 # optional if you need storage
